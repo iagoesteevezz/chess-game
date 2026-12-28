@@ -2,7 +2,7 @@
 
 A modern, fully functional, and responsive chess web application built with TypeScript. It features a complete set of tools for chess enthusiasts, including local play, AI opponents, online multiplayer capabilities, and game analysis tools.
 
-**👉 Play the Live Demo Here:** https://iagoesteevezz.github.io/chess-game/
+**👉 Play the Live Demo Here:** https://chess-game.iagoestevez.com/
 
 ---
 
